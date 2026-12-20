@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Fifth snooze. Fine. I have told the meeting you are 'on your way' and told your bed the truth: you live here now."
+LINE = "Fifth snooze, noted. I told your 9 AM you died peacefully in your sleep; the blanket sends its condolences."
 
 def main():
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
